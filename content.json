@@ -1,0 +1,305 @@
+{
+ "tiktok": "",
+ "hero": "hero-autumn.jpg",
+ "about": "selfie.jpg",
+ "contact": "rose.jpg",
+ "work": [
+  {
+   "img": "escape.jpg",
+   "t": "The Escape",
+   "k": "3D browser game",
+   "d": "From a blank HTML file to my own 3D game in one weekend, after an A-Frame course on Codecademy. Find 5 glowing orbs in a dark, foggy forest and reach the portal before the skeletons catch you. It also works in VR headsets.",
+   "u": "HTML, JavaScript, A-Frame, three.js, WebXR. 3D models: Soldier (CC-BY) and Skeleton by Quaternius via Poly Pizza.",
+   "link": "https://amanihabib810-stack.github.io/A-Frame/",
+   "go": "Play the game",
+   "w": "Third-person hero: Walks, runs, rolls and punches\nEnemy waves: Skeletons spawn and chase you\nGame screens: Hearts, timer, subtitles, win and game over\nNight swamp: Fog, glowing pools and fireflies",
+   "g": "Projects",
+   "v": "escape-game.mp4"
+  },
+  {
+   "img": "yhdessa.jpg",
+   "t": "Yhdessä website",
+   "k": "Web design and front-end",
+   "d": "I'm modernising the site of Yhdessä-yhdistys in Turku with a cleaner layout, new animations and a more welcoming look, so it's easier to engage with the association's work. It's still in progress, with more refinements on the way.",
+   "u": "Web design, HTML5, CSS, CMS, SEO",
+   "link": "https://yhdessa.fi",
+   "go": "Visit the site",
+   "w": "Animated homepage: With a refreshed visual identity\nNews page: Smoother layout, easier to read\nCustom UI: Own components and subtle motion\nAlways improving: Bug fixes and better performance",
+   "g": "Projects"
+  },
+  {
+   "img": "security.jpg",
+   "t": "Security testing",
+   "k": "Cybersecurity lab",
+   "d": "Hands-on work with packet analysis, password security, side-channel attacks, digital signatures and fuzzing.",
+   "u": "Wireshark, Docker, Linux, Python",
+   "link": "",
+   "go": "",
+   "w": "Packet analysis: Reading traffic in Wireshark\nPassword security: How weak ones break\nSide-channel attacks: What a system leaks\nFuzzing: Odd input that finds bugs",
+   "g": "Projects"
+  },
+  {
+   "img": "fabrication.jpg",
+   "t": "Digital Fabrication",
+   "k": "Course project, 2025",
+   "d": "I was responsible for the project's documentation and fabrication phases, and worked through 3D printing, hardware, integration and testing with the team.",
+   "u": "3D printing, hardware, documentation",
+   "link": "",
+   "go": "",
+   "g": "Projects",
+   "w": "3D printing: Sliced and printed our own parts\nDocumentation: My responsibility\nHardware: Explored different components\nTesting: Solved integration problems as a team"
+  },
+  {
+   "img": "poster.jpg",
+   "t": "Erasmus+ infopack",
+   "k": "Training course infopack",
+   "d": "An information pack for an Erasmus+ training course on change through participation. The cover pairs views from Georgia and Finland.",
+   "u": "Information pack, visual identity",
+   "link": "",
+   "go": "",
+   "w": "Training course: Made for participants\nGeorgia and Finland: Two views, two flags\nTheme: Change through participation",
+   "g": "Design"
+  },
+  {
+   "img": "magazine.jpg",
+   "t": "Yhdessä-lehti",
+   "k": "Yearly magazine, 2026",
+   "d": "The 2026 yearly magazine of Yhdessä-yhdistys. The cover sets warm watercolour around a world map.",
+   "u": "Editorial design",
+   "link": "",
+   "go": "",
+   "w": "Yearly magazine: The 2026 issue\nColours: Orange and pink watercolour\nWorld map: One fine line drawing",
+   "g": "Design"
+  },
+  {
+   "img": "gala.jpg",
+   "t": "Victory Gala Night",
+   "k": "Event poster, 2025",
+   "d": "A poster for the Turku Tigers victory gala in Turku, with the programme, ticket prices and a QR code for buying tickets.",
+   "u": "Event poster, layout",
+   "link": "",
+   "go": "",
+   "g": "Design",
+   "w": "Black and gold: A festive evening look\nTicket QR code: From poster to purchase\nAll in one place: Date, venue, programme and prices"
+  },
+  {
+   "img": "match.jpg",
+   "t": "Match schedule",
+   "k": "Sports poster",
+   "d": "A match-day poster for Turku Tigers that shows the team's three games, with times, opponents and team logos.",
+   "u": "Sports graphics, layout",
+   "link": "",
+   "go": "",
+   "g": "Design",
+   "w": "Three matches: Easy to read at a glance\nPitch background: Grass, floodlights and a ball\nTeam logos: Every opponent side by side"
+  },
+  {
+   "img": "sv-logo.jpg",
+   "t": "SV monogram",
+   "k": "Logo design",
+   "d": "A monogram that wraps two serif letters in an engraved flourish.",
+   "u": "Logo, branding",
+   "link": "",
+   "go": "",
+   "w": "Two letters: S and V in classic serif\nFlourish: An engraved leaf around them\nMy mark: Signed with my infinity logo",
+   "g": "Design"
+  },
+  {
+   "img": "leap.jpg",
+   "t": "AI ambassador",
+   "k": "Student ambassador",
+   "d": "I was an ambassador for a new AI company and helped other students get started with its app.",
+   "u": "AI tools, guiding others, communication",
+   "link": "",
+   "go": "",
+   "w": "Helping students: Getting started with the app\nNo-code AI: Building apps without programming",
+   "g": "IKON AI"
+  },
+  {
+   "img": "dash-amani.jpg",
+   "t": "DASH The Sprint '26",
+   "k": "IKON AI ambassador, March 2026",
+   "d": "I was at DASH The Sprint '26 as an ambassador for IKON AI. The Sprint is a three-day design sprint at Valo Hotel in Helsinki, where teams from different fields solve real company challenges.",
+   "w": "Ambassador: Representing IKON AI\nThree days: 27 to 29 March 2026\nDesign sprint: Mixed teams, real challenges",
+   "u": "",
+   "link": "",
+   "go": "",
+   "g": "IKON AI"
+  },
+  {
+   "img": "dash-badge.jpg",
+   "t": "Behind the badge",
+   "k": "DASH The Sprint '26",
+   "d": "My ambassador badge, a laptop and plenty of energy drinks. IKON AI was one of the partners on the badge, next to names like Yle, Google and Logitech.",
+   "w": "",
+   "u": "",
+   "link": "",
+   "go": "",
+   "g": "IKON AI"
+  }
+ ],
+ "videos": [],
+ "photos": [
+  {
+   "img": "ph-lake.jpg",
+   "t": "",
+   "a": "Lakeside village with church towers below green mountains",
+   "r": 1.3333
+  },
+  {
+   "img": "gallery.jpg",
+   "t": "",
+   "a": "Paintings of toy figures outside an art gallery",
+   "r": 0.75
+  },
+  {
+   "img": "ph-red.jpg",
+   "t": "",
+   "a": "Art installation of red threads in a dark room",
+   "r": 0.75
+  },
+  {
+   "img": "latte.jpg",
+   "t": "",
+   "a": "Latte with a bear drawn in the foam",
+   "r": 0.75
+  },
+  {
+   "img": "ph-river.jpg",
+   "t": "",
+   "a": "Row of colourful houses by a river at sunset",
+   "r": 1.3333
+  },
+  {
+   "img": "ph-valley.jpg",
+   "t": "",
+   "a": "Valley seen through leaves and an old stone wall",
+   "r": 0.75
+  },
+  {
+   "img": "sweets.jpg",
+   "t": "",
+   "a": "Animal-shaped cakes in a pastry shop window",
+   "r": 0.75
+  },
+  {
+   "img": "ph-night.jpg",
+   "t": "",
+   "a": "Old palace building lit up at night",
+   "r": 0.5627
+  },
+  {
+   "img": "waffle.jpg",
+   "t": "",
+   "a": "Waffle with ice cream and chocolate sauce",
+   "r": 0.75
+  }
+ ],
+ "strip": [
+  {
+   "img": "rose.jpg",
+   "t": "Amani with a blue rose"
+  },
+  {
+   "img": "cafe.jpg",
+   "t": "Amani at a café counter"
+  },
+  {
+   "img": "selfie.jpg",
+   "t": "Amani on campus"
+  },
+  {
+   "img": "leap.jpg",
+   "t": "Amani talking with a team"
+  },
+  {
+   "img": "hero-my0o7ys5.jpg",
+   "t": "Amani with a coffee"
+  }
+ ],
+ "exp": [
+  {
+   "img": "",
+   "y": "2020–23",
+   "p": "Turku",
+   "t": "Upper secondary school",
+   "d": "Matriculation examination at Turun normaalikoulun lukio."
+  },
+  {
+   "img": "poster.jpg",
+   "y": "2020–23",
+   "p": "Erasmus+",
+   "t": "International youth projects",
+   "d": "Green Youth Hubs and Human Compass projects."
+  },
+  {
+   "img": "",
+   "y": "2021–22",
+   "p": "Turku",
+   "t": "Student council vice chair",
+   "d": "Led meetings and planned events, the yearly plan and communications with the board."
+  },
+  {
+   "img": "study.jpg",
+   "y": "2024–now",
+   "p": "Oulu",
+   "t": "University of Oulu",
+   "d": "Bachelor's and Master's in Computer Science & Engineering, majoring in cybersecurity."
+  },
+  {
+   "img": "",
+   "y": "2024–now",
+   "p": "Turku",
+   "t": "Restaurant worker",
+   "d": "Orders, customer service and solving problems on the spot at Classic Pizza & Makaronitehdas."
+  },
+  {
+   "img": "yhdessa.jpg",
+   "y": "2026–now",
+   "p": "Yhdessä-yhdistys",
+   "t": "IT Content Creator",
+   "d": "5–10 pieces of digital content a month, search engine optimisation, the website redesign and the 2026 magazine cover."
+  },
+  {
+   "img": "dash-amani.jpg",
+   "y": "March 2026",
+   "p": "IKON AI",
+   "t": "Ambassador at DASH The Sprint '26",
+   "d": "Represented IKON AI at the three-day design sprint in Helsinki."
+  },
+  {
+   "img": "ou-netherlands.jpg",
+   "y": "2026",
+   "p": "OuluES",
+   "t": "Excursion & Partnership Manager",
+   "d": "LEAP Netherlands and the LEAP Helsinki visits to Swarmia, RELEX Solutions and Aalto. Budget, risks, schedule and partners."
+  }
+ ],
+ "oulu": [
+  {
+   "img": "ou-helsinki.jpg",
+   "t": "LEAP Helsinki",
+   "y": "2026",
+   "d": "A startup trip from Oulu to Helsinki during Slush week. I organised our visits to Swarmia, RELEX Solutions and Aalto University, where this photo was taken at Aaltoes."
+  },
+  {
+   "img": "ou-panathenea.jpg",
+   "t": "Panathēnea",
+   "y": "2026",
+   "d": "At the Panathēnea startup festival in Greece I helped organise and host Arctic Agora, OuluES's side event. Founders at different stages talked about building and scaling globally from the Nordics."
+  },
+  {
+   "img": "ou-netherlands.jpg",
+   "t": "LEAP Netherlands",
+   "y": "2026",
+   "d": "I co-organised 5 days in Amsterdam, Delft and The Hague, with more than 10 startups, labs and investors, from QuTech and The Green Village to the Embassy of Finland."
+  },
+  {
+   "img": "ou-oslo.jpg",
+   "t": "Oslo excursion",
+   "y": "2025",
+   "d": "I was Excursion Project Manager for this trip with Jyväskylä Entrepreneurship Society. We visited Kahoot!, Oslo Science Park, the Embassy of Finland and Appfarm."
+  }
+ ],
+ "phone": "hero-my0o7ys5.jpg"
+}
